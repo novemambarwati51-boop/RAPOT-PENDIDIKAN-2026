@@ -1,0 +1,6 @@
+{
+  "name": "Presentasi Rapor Pendidikan SMPN 3 Puger 2026",
+  "description": "Dek presentasi interaktif Laporan Rapor Pendidikan, Rekomendasi Keseluruhan, dan Rekomendasi Prioritas UPTD Satuan Pendidikan SMPN 3 Puger Tahun 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
